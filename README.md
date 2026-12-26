@@ -185,7 +185,7 @@ I'm **Shashi Thakur**, a Full Stack Developer with **5+ years of experience** bu
 <div align="center">
   <img width="96%" src="https://raw.githubusercontent.com/shashithakur-dev/shashithakur-dev/output/activity-graph.svg" alt="Recent public GitHub activity graph" />
   <br/>
-  <img width="72%" src="https://streak-stats.demolab.com?user=shashithakur-dev&hide_border=true&background=0B1228&ring=8B5CF6&fire=8BE9FF&currStreakLabel=8BE9FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+  <sub>Profile telemetry is regenerated daily from GitHub public data.</sub>
 </div>
 
 ### 🐍 Contribution Constellation
