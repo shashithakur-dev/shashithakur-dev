@@ -54,7 +54,7 @@ I'm a **Full Stack Developer** focused on building reliable web applications, hi
 
 **CMS, eCommerce & Tools**
 
-<img src="https://skillicons.dev/icons?i=wordpress, Shopify,git,github,vscode" alt="CMS and tools" />
+<img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode" alt="CMS and tools" />
 
 <br/>
 
@@ -70,7 +70,44 @@ I'm a **Full Stack Developer** focused on building reliable web applications, hi
 <p>Automatically updated from my latest public GitHub repositories. The list refreshes every day.</p>
 
 <!-- PROJECTS:START -->
-_Your latest projects will appear here automatically._
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔹 <a href="https://github.com/shashithakur-dev/mern-ecommerce">mern-ecommerce</a></h3>
+      <p>Full-stack MERN eCommerce application with authentication, product management, cart, order processing, and Stripe payments.</p>
+      <sub>🧩 JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔹 <a href="https://github.com/shashithakur-dev/spaces">spaces</a></h3>
+      <p>Explore the repository and its implementation on GitHub.</p>
+      <sub>🧩 JavaScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔹 <a href="https://github.com/shashithakur-dev/dakshini-sweets">dakshini-sweets</a></h3>
+      <p>Explore the repository and its implementation on GitHub.</p>
+      <sub>🧩 CSS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔹 <a href="https://github.com/shashithakur-dev/codemedic-ai">codemedic-ai</a></h3>
+      <p>Explore the repository and its implementation on GitHub.</p>
+      <sub>🧩 TypeScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔹 <a href="https://github.com/shashithakur-dev/portfolio">portfolio</a></h3>
+      <p>Full-stack developer portfolio.</p>
+      <sub>🧩 HTML</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔹 <a href="https://github.com/shashithakur-dev/shopify-ai-gateway">shopify-ai-gateway</a></h3>
+      <p>Explore the repository and its implementation on GitHub.</p>
+      <sub>🧩 JavaScript</sub>
+    </td>
+  </tr>
+</table>
 <!-- PROJECTS:END -->
 
 ## 📊 GitHub Statistics
