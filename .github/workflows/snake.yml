@@ -10,6 +10,7 @@ on:
     paths:
       - ".github/workflows/snake.yml"
       - ".github/scripts/generate_profile_assets.py"
+      - "README.md"
 
 permissions:
   contents: write
