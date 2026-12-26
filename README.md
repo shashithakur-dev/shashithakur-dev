@@ -16,7 +16,7 @@
     <tr>
       <td align="center"><b>5+ YEARS</b><br/><sub>Experience</sub></td>
       <td align="center"><b>MERN STACK</b><br/><sub>Core expertise</sub></td>
-      <td align="center"><b>Chandigarh</b><br/><sub>India</sub></td>
+      <td align="center"><b>CHANDIGARH</b><br/><sub>India</sub></td>
       <td align="center"><b>REMOTE READY</b><br/><sub>Worldwide</sub></td>
     </tr>
   </table>
