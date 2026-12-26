@@ -1,104 +1,100 @@
 <div align="center">
+  <img src="assets/profile-banner.svg" alt="Shashi Thakur — Full Stack Developer" width="100%" />
 
-# Hi, I'm Shashi Thakur 👋
+  <p>
+    <a href="https://shashithakurdigital.com/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/shashi2641/"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://wa.me/919015042368"><img src="https://img.shields.io/badge/LET'S_TALK-0891B2?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  </p>
 
-### Full Stack Developer | MERN Stack | Shopify | WordPress
-
-I build modern, responsive web applications and eCommerce experiences for businesses, startups, and agencies.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://shashithakurdigital.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashi2641/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shashithakur-dev)
-
+  <p><b>5+ Years Experience</b> &nbsp;·&nbsp; Chandigarh, India &nbsp;·&nbsp; Open to Remote Work</p>
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-- 💻 Full Stack Developer with **5+ years of experience**.
-- 🚀 Building web applications, custom eCommerce stores, and business websites.
-- 🛍️ Experienced with **Shopify, Liquid, WordPress, and WooCommerce**.
-- ⚙️ Working across frontend, backend, APIs, integrations, and deployment.
-- 🌍 Open to remote opportunities and interesting projects worldwide.
-- 📍 Chandigarh, India.
+I'm a **Full Stack Developer** focused on building reliable web applications, high-converting eCommerce experiences, and custom business solutions. I work across the stack, from polished user interfaces to backend logic, APIs, and integrations.
 
-## Tech Stack
+- 🚀 **What I do:** Full-stack web development, Shopify development, and WordPress solutions.
+- 🧩 **How I work:** Clean implementation, responsive experiences, practical problem-solving, and maintainable code.
+- 🌍 **Who I work with:** Startups, agencies, and businesses looking for a dependable development partner.
+- 📬 **Availability:** Open to remote roles, collaborations, and project discussions.
+
+## 🛠️ What I Can Help You Build
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🌐 Full Stack Development</h3>
+      <p align="center">Modern web applications, dashboards, custom functionality, backend systems, and REST API integrations.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🛍️ Shopify & eCommerce</h3>
+      <p align="center">Custom Shopify themes, Liquid sections, storefront improvements, WooCommerce, and store integrations.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">⚡ CMS & Business Websites</h3>
+      <p align="center">WordPress development, custom layouts, responsive business websites, and performance-focused updates.</p>
+    </td>
+  </tr>
+</table>
+
+## ⚙️ Tech Stack
+
+<div align="center">
 
 **Frontend**
-  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=fff)
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,jquery" alt="Frontend skills" />
 
 **Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
-![Express.js](https://img.shields.io/badge/Express.js-000?style=flat-square&logo=express&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=fff)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=fff)
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,php,mysql" alt="Backend skills" />
 
-**CMS & eCommerce**
+**CMS, eCommerce & Tools**
 
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=fff)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=fff)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=fff)
-![Wix](https://img.shields.io/badge/Wix-000?style=flat-square&logo=wix&logoColor=fff)
+<img src="https://skillicons.dev/icons?i=wordpress, Shopify,git,github,vscode" alt="CMS and tools" />
 
-**Tools & APIs**
+<br/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=fff)
-![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
-![AJAX](https://img.shields.io/badge/AJAX-005571?style=flat-square)
-
-## Featured Projects
-
-Projects below are pulled automatically from my latest public GitHub repositories. This section refreshes daily.
-
-<!-- PROJECTS:START -->
-- **[mern-ecommerce](https://github.com/shashithakur-dev/mern-ecommerce)** · JavaScript
-  Full-stack MERN E-Commerce application featuring user authentication, product management, shopping cart, order processing, and Stripe payment integration.
-
-- **[spaces](https://github.com/shashithakur-dev/spaces)** · JavaScript
-  No description provided yet.
-
-- **[dakshini-sweets](https://github.com/shashithakur-dev/dakshini-sweets)** · CSS
-  No description provided yet.
-
-- **[codemedic-ai](https://github.com/shashithakur-dev/codemedic-ai)** · TypeScript
-  No description provided yet.
-
-- **[portfolio](https://github.com/shashithakur-dev/portfolio)** · HTML
-  Full-stack developer
-
-- **[shopify-ai-gateway](https://github.com/shashithakur-dev/shopify-ai-gateway)** · JavaScript
-  No description provided yet.
-<!-- PROJECTS:END -->
-
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shashithakur-dev&show_icons=true&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashithakur-dev&layout=compact&hide_border=true)
+<img src="https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Liquid" />
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/AJAX-0F766E?style=flat-square" alt="AJAX" />
 
 </div>
 
-## Let's Connect
+## 🚀 Selected Projects
 
-I'm open to discussing remote roles, collaborations, and web development projects.
+<p>Automatically updated from my latest public GitHub repositories. The list refreshes every day.</p>
 
-- **Portfolio:** [shashithakurdigital.com](https://shashithakurdigital.com/)
-- **LinkedIn:** [linkedin.com/in/shashi2641](https://www.linkedin.com/in/shashi2641/)
-- **WhatsApp:** [+91 90150 42368](https://wa.me/919015042368)
-- **GitHub:** [@shashithakur-dev](https://github.com/shashithakur-dev)
+<!-- PROJECTS:START -->
+_Your latest projects will appear here automatically._
+<!-- PROJECTS:END -->
 
----
+## 📊 GitHub Statistics
 
 <div align="center">
-  <i>Thanks for visiting my profile! ⭐</i>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shashithakur-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="Shashi's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashithakur-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=shashithakur-dev&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+</div>
+
+## 🤝 Let's Work Together
+
+Have a product idea, an eCommerce store to improve, or a web development role to discuss? I'd be happy to connect.
+
+<div align="center">
+  <a href="https://shashithakurdigital.com/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shashi2641/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://wa.me/919015042368"><img src="https://img.shields.io/badge/WHATSAPP_ME-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</div>
+
+<div align="center">
+  <br/>
+  <sub>Thanks for stopping by. If you like what I build, consider following my work ⭐</sub>
 </div>
