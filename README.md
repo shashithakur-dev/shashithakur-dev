@@ -6,9 +6,10 @@
   </p>
 
   <p>
-    <a href="https://shashithakurdigital.com/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://shashithakurdev.com/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/shashi2641/"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://wa.me/919015042368"><img src="https://img.shields.io/badge/LET'S_TALK-0891B2?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="mailto:rajputshashi13599@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
   <p><b>5+ Years of Experience</b> &nbsp;·&nbsp; Chandigarh, India &nbsp;·&nbsp; Open to Remote Opportunities</p>
@@ -160,12 +161,13 @@ A selection of my public work across full-stack applications, AI-powered develop
 
 ## 🤝 Let's Build Something
 
-Have an idea, need a full-stack developer, or looking for someone to join your remote team? Let's connect.
+Have an idea, need a full-stack developer, or looking for someone to join your remote team? Let's connect at **rajputshashi13599@gmail.com**.
 
 <div align="center">
-  <a href="https://shashithakurdigital.com/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View portfolio" /></a>
+  <a href="https://shashithakurdev.com/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View portfolio" /></a>
   <a href="https://www.linkedin.com/in/shashi2641/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://wa.me/919015042368"><img src="https://img.shields.io/badge/WHATSAPP_ME-059669?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:rajputshashi13599@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <div align="center">
