@@ -16,7 +16,7 @@
     <tr>
       <td align="center"><b>5+ YEARS</b><br/><sub>Experience</sub></td>
       <td align="center"><b>MERN STACK</b><br/><sub>Core expertise</sub></td>
-      <td align="center"><b>CHANDIGARH</b><br/><sub>India</sub></td>
+      <td align="center"><b>HARYANA</b><br/><sub>India</sub></td>
       <td align="center"><b>REMOTE READY</b><br/><sub>Worldwide</sub></td>
     </tr>
   </table>
@@ -178,12 +178,12 @@ I'm **Shashi Thakur**, a Full Stack Developer with **5+ years of experience** bu
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shashithakur-dev&show_icons=true&hide_border=true&bg_color=0B1228&title_color=8BE9FF&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashithakur-dev&layout=donut&hide_border=true&bg_color=0B1228&title_color=8BE9FF&text_color=C9D1D9" alt="Circular language distribution" />
+  <img width="58%" src="https://raw.githubusercontent.com/shashithakur-dev/shashithakur-dev/output/github-stats.svg" alt="GitHub public statistics" />
+  <img width="40%" src="https://raw.githubusercontent.com/shashithakur-dev/shashithakur-dev/output/top-languages.svg" alt="Programming language distribution" />
 </div>
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=shashithakur-dev&bg_color=0B1228&color=8BE9FF&line=8B5CF6&point=F9A8D4&area=true&hide_border=true" alt="Contribution activity graph" />
+  <img width="96%" src="https://raw.githubusercontent.com/shashithakur-dev/shashithakur-dev/output/activity-graph.svg" alt="Recent public GitHub activity graph" />
   <br/>
   <img width="72%" src="https://streak-stats.demolab.com?user=shashithakur-dev&hide_border=true&background=0B1228&ring=8B5CF6&fire=8BE9FF&currStreakLabel=8BE9FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 </div>
