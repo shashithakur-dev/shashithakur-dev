@@ -60,7 +60,23 @@ I build modern, responsive web applications and eCommerce experiences for busine
 Projects below are pulled automatically from my latest public GitHub repositories. This section refreshes daily.
 
 <!-- PROJECTS:START -->
-_Projects will appear here after the first scheduled or manual workflow run._
+- **[mern-ecommerce](https://github.com/shashithakur-dev/mern-ecommerce)** · JavaScript
+  Full-stack MERN E-Commerce application featuring user authentication, product management, shopping cart, order processing, and Stripe payment integration.
+
+- **[spaces](https://github.com/shashithakur-dev/spaces)** · JavaScript
+  No description provided yet.
+
+- **[dakshini-sweets](https://github.com/shashithakur-dev/dakshini-sweets)** · CSS
+  No description provided yet.
+
+- **[codemedic-ai](https://github.com/shashithakur-dev/codemedic-ai)** · TypeScript
+  No description provided yet.
+
+- **[portfolio](https://github.com/shashithakur-dev/portfolio)** · HTML
+  Full-stack developer
+
+- **[shopify-ai-gateway](https://github.com/shashithakur-dev/shopify-ai-gateway)** · JavaScript
+  No description provided yet.
 <!-- PROJECTS:END -->
 
 ## GitHub Activity
