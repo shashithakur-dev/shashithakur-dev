@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import urllib.request
@@ -26,8 +27,8 @@ def fetch_repositories():
         return json.loads(response.read().decode("utf-8"))
 
 
-def clean(value):
-    return (value or "").replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
+def safe(value):
+    return html.escape((value or "").replace("\r", " ").replace("\n", " ").strip())
 
 
 def render_projects(repositories):
@@ -42,17 +43,26 @@ def render_projects(repositories):
     if not selected:
         return "_No public projects found yet._"
 
-    lines = []
-    for repo in selected:
-        name = clean(repo.get("name"))
-        description = clean(repo.get("description")) or "No description provided yet."
-        language = clean(repo.get("language")) or "Project"
-        url = repo.get("html_url", "")
-        lines.append(
-            f"- **[{name}]({url})** · {language}\n"
-            f"  {description}"
-        )
-    return "\n\n".join(lines)
+    rows = []
+    for index in range(0, len(selected), 2):
+        cells = []
+        for repo in selected[index:index + 2]:
+            name = safe(repo.get("name"))
+            description = safe(repo.get("description")) or "Explore this repository on GitHub."
+            language = safe(repo.get("language")) or "Project"
+            url = html.escape(repo.get("html_url", ""), quote=True)
+            cells.append(
+                '<td width="50%" valign="top">'
+                f'<h3>🔹 <a href="{url}">{name}</a></h3>'
+                f'<p>{description}</p>'
+                f'<sub>🧩 {language}</sub>'
+                '</td>'
+            )
+        if len(cells) == 1:
+            cells.append('<td width="50%" valign="top"></td>')
+        rows.append("<tr>" + "".join(cells) + "</tr>")
+
+    return '<table>\n' + "\n".join(rows) + '\n</table>'
 
 
 def main():
@@ -70,7 +80,7 @@ def main():
     if updated != readme:
         with open(README_PATH, "w", encoding="utf-8") as file:
             file.write(updated)
-        print("Featured projects updated.")
+        print("Featured project cards updated.")
     else:
         print("Featured projects are already up to date.")
 
