@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Shashi Thakur — Full Stack Developer" width="100%" />
+  <img src="assets/solar-system.svg" alt="Shashi Thakur — Full Stack Developer, animated solar system theme" width="100%" />
 
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Building+Scalable+Web+Applications;Turning+Ideas+Into+Reliable+Products" alt="Animated introduction" />
@@ -13,11 +13,12 @@
   </p>
 
   <p><b>5+ Years of Experience</b> &nbsp;·&nbsp; Chandigarh, India &nbsp;·&nbsp; Open to Remote Opportunities</p>
+  <p><i>Building digital worlds, one well-engineered orbit at a time.</i></p>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🌌 Mission Control — About Me
 
 I'm **Shashi Thakur**, a Full Stack Developer with 5+ years of experience building modern, responsive, and scalable web applications. My core focus is the **MERN stack** — creating complete products from intuitive React interfaces to secure backend services and database architecture.
 
@@ -27,7 +28,7 @@ I'm **Shashi Thakur**, a Full Stack Developer with 5+ years of experience buildi
 - 🚀 **Approach:** Clean code, maintainable architecture, performance, and practical problem-solving.
 - 🌍 **Collaboration:** Open to remote roles, product teams, agencies, and international projects.
 
-## 💻 Core Technology Stack
+## 🪐 The Core Orbit — Technology Stack
 
 <div align="center">
 
@@ -57,7 +58,7 @@ My primary focus is full-stack JavaScript development. I also bring experience w
 
 </div>
 
-## 🚀 Projects & Experiments
+## 🛰️ Missions Launched — Projects & Experiments
 
 A selection of my public work across full-stack applications, AI-powered developer tools, SaaS platforms, eCommerce, and creative development. Each card links directly to its repository.
 
@@ -138,7 +139,7 @@ A selection of my public work across full-stack applications, AI-powered develop
 </table>
 <!-- PROJECTS:END -->
 
-## 📈 GitHub Analytics
+## 🌠 Signals from GitHub — Analytics
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shashithakur-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
@@ -153,13 +154,13 @@ A selection of my public work across full-stack applications, AI-powered develop
   <img width="70%" src="https://streak-stats.demolab.com?user=shashithakur-dev&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 </div>
 
-### 🐍 Contribution Journey
+### 🐍 Contribution Constellation
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/shashithakur-dev/shashithakur-dev/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution grid snake" width="100%" />
 </div>
 
-## 🤝 Let's Build Something
+## 🌍 Ready for the Next Mission?
 
 Have an idea, need a full-stack developer, or looking for someone to join your remote team? Let's connect at **rajputshashi13599@gmail.com**.
 
