@@ -2,128 +2,165 @@
   <img src="assets/profile-banner.svg" alt="Shashi Thakur — Full Stack Developer" width="100%" />
 
   <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Building+Scalable+Web+Applications;Turning+Ideas+Into+Reliable+Products" alt="Animated introduction" />
+  </p>
+
+  <p>
     <a href="https://shashithakurdigital.com/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/shashi2641/"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://wa.me/919015042368"><img src="https://img.shields.io/badge/LET'S_TALK-0891B2?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   </p>
 
-  <p><b>5+ Years Experience</b> &nbsp;·&nbsp; Chandigarh, India &nbsp;·&nbsp; Open to Remote Work</p>
+  <p><b>5+ Years of Experience</b> &nbsp;·&nbsp; Chandigarh, India &nbsp;·&nbsp; Open to Remote Opportunities</p>
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** focused on building reliable web applications, high-converting eCommerce experiences, and custom business solutions. I work across the stack, from polished user interfaces to backend logic, APIs, and integrations.
+I'm **Shashi Thakur**, a Full Stack Developer with 5+ years of experience building modern, responsive, and scalable web applications. My core focus is the **MERN stack** — creating complete products from intuitive React interfaces to secure backend services and database architecture.
 
-- 🚀 **What I do:** Full-stack web development, Shopify development, and WordPress solutions.
-- 🧩 **How I work:** Clean implementation, responsive experiences, practical problem-solving, and maintainable code.
-- 🌍 **Who I work with:** Startups, agencies, and businesses looking for a dependable development partner.
-- 📬 **Availability:** Open to remote roles, collaborations, and project discussions.
+- ⚛️ **Frontend:** Building responsive, accessible interfaces with React.js, JavaScript, HTML5, and CSS3.
+- 🧠 **Backend:** Developing APIs, business logic, authentication, and integrations with Node.js and Express.js.
+- 🍃 **Database:** Designing and working with MongoDB and data-driven application workflows.
+- 🚀 **Approach:** Clean code, maintainable architecture, performance, and practical problem-solving.
+- 🌍 **Collaboration:** Open to remote roles, product teams, agencies, and international projects.
 
-## 🛠️ What I Can Help You Build
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">🌐 Full Stack Development</h3>
-      <p align="center">Modern web applications, dashboards, custom functionality, backend systems, and REST API integrations.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🛍️ Shopify & eCommerce</h3>
-      <p align="center">Custom Shopify themes, Liquid sections, storefront improvements, WooCommerce, and store integrations.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">⚡ CMS & Business Websites</h3>
-      <p align="center">WordPress development, custom layouts, responsive business websites, and performance-focused updates.</p>
-    </td>
-  </tr>
-</table>
-
-## ⚙️ Tech Stack
+## 💻 Core Technology Stack
 
 <div align="center">
 
-**Frontend**
+### MERN Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,jquery" alt="Frontend skills" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,ts&theme=dark" alt="React, Node.js, Express, MongoDB, JavaScript and TypeScript" />
 
-**Backend & Database**
+### Frontend & Developer Tools
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,php,mysql" alt="Backend skills" />
-
-**CMS, eCommerce & Tools**
-
-<img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode" alt="CMS and tools" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Liquid" />
-<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square" alt="REST APIs" />
-<img src="https://img.shields.io/badge/AJAX-0F766E?style=flat-square" alt="AJAX" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,vite,redux,git,github,vscode&theme=dark" alt="Frontend and developer tools" />
 
 </div>
 
-## 🚀 Selected Projects
+## 🧰 Additional Skills
 
-<p>Automatically updated from my latest public GitHub repositories. The list refreshes every day.</p>
+My primary focus is full-stack JavaScript development. I also bring experience with CMS and eCommerce platforms when a project needs them.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/AJAX-0F766E?style=for-the-badge" alt="AJAX" />
+
+</div>
+
+## 🚀 Projects & Experiments
+
+A selection of my public work across full-stack applications, AI-powered developer tools, SaaS platforms, eCommerce, and creative development. Each card links directly to its repository.
 
 <!-- PROJECTS:START -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/shashithakur-dev/mern-ecommerce">mern-ecommerce</a></h3>
-      <p>Full-stack MERN eCommerce application with authentication, product management, cart, order processing, and Stripe payments.</p>
-      <sub>🧩 JavaScript</sub>
+      <h3>🛒 <a href="https://github.com/shashithakur-dev/mern-ecommerce">MERN E-Commerce</a></h3>
+      <p>A full-stack online store with customer authentication, product and category management, cart, checkout, order history, admin workflows, and Stripe payment integration.</p>
+      <sub><b>React · Redux Toolkit · Node.js · Express · MongoDB · Stripe</b></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/shashithakur-dev/spaces">spaces</a></h3>
-      <p>Explore the repository and its implementation on GitHub.</p>
-      <sub>🧩 JavaScript</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/shashithakur-dev/dakshini-sweets">dakshini-sweets</a></h3>
-      <p>Explore the repository and its implementation on GitHub.</p>
-      <sub>🧩 CSS</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/shashithakur-dev/codemedic-ai">codemedic-ai</a></h3>
-      <p>Explore the repository and its implementation on GitHub.</p>
-      <sub>🧩 TypeScript</sub>
+      <h3>🛍️ <a href="https://github.com/shashithakur-dev/grocera">Grocera</a></h3>
+      <p>A grocery commerce platform with a React storefront and admin panel, backed by an Express API for products, orders, shipping labels, and email workflows.</p>
+      <sub><b>React · Node.js · Express · MongoDB · Stripe · Cloudinary</b></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/shashithakur-dev/portfolio">portfolio</a></h3>
-      <p>Full-stack developer portfolio.</p>
-      <sub>🧩 HTML</sub>
+      <h3>🤖 <a href="https://github.com/shashithakur-dev/codemedic-ai">CodeMedic AI</a></h3>
+      <p>An AI-powered developer workspace for code diagnostics, website and repository audits, screenshot-to-code generation, API inspection, analysis history, and reports.</p>
+      <sub><b>Next.js · React · TypeScript · Supabase · Groq AI · Tailwind</b></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔹 <a href="https://github.com/shashithakur-dev/shopify-ai-gateway">shopify-ai-gateway</a></h3>
-      <p>Explore the repository and its implementation on GitHub.</p>
-      <sub>🧩 JavaScript</sub>
+      <h3>🏢 <a href="https://github.com/shashithakur-dev/spaces">46Spaces</a></h3>
+      <p>A website and CMS platform with project and blog management, enquiry inbox, visual menu and form builders, media library, SEO settings, and a secure admin workspace.</p>
+      <sub><b>React · Vite · Express · Prisma · PostgreSQL</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌾 <a href="https://github.com/shashithakur-dev/tandil-app">Tandil</a></h3>
+      <p>An agriculture service management platform supporting role-based operations for clients, technicians, supervisors, HR, and area managers, including subscriptions, visits, orders, and reports.</p>
+      <sub><b>Laravel · PHP · MySQL · REST API</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/shashithakur-dev/nexus-ai">Nexus AI</a></h3>
+      <p>An enterprise-oriented agentic SaaS application foundation, combining a modern Next.js interface with backend services, data persistence, motion, and analytics visualisation.</p>
+      <sub><b>Next.js · React · Express · MongoDB · Framer Motion · Recharts</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/shashithakur-dev/Ascii-Pixel">Ascii-Pixel</a></h3>
+      <p>A creative Python project that transforms video frames into colourful ASCII animations while preserving original RGB colours, with adjustable resolution and smooth rendering.</p>
+      <sub><b>Python · OpenCV · NumPy · Pygame</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍰 <a href="https://github.com/shashithakur-dev/dakshini-sweets">Dakshini Homemade Delights</a></h3>
+      <p>A polished product-focused storefront for homemade ghee, biscuits, and cakes, with a responsive layout, product browsing, and brand storytelling.</p>
+      <sub><b>HTML · CSS · JavaScript</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 <a href="https://github.com/shashithakur-dev/shopify-ai-gateway">Shopify AI Gateway</a></h3>
+      <p>A lightweight serverless integration layer that securely bridges Shopify storefront workflows with the OpenAI API.</p>
+      <sub><b>Node.js · OpenAI API · Serverless</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/shashithakur-dev/contracts">Smart Contract Workspace</a></h3>
+      <p>A Hardhat-based Solidity development workspace configured with multiple compiler versions, OpenZeppelin contracts, and Ethereum tooling.</p>
+      <sub><b>Solidity · Hardhat · Ethers.js · OpenZeppelin</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/shashithakur-dev/taskflow">Taskflow</a></h3>
+      <p>A lightweight React and TypeScript starter project configured with Vite, Tailwind CSS, and Lucide icons for building modern workflow interfaces.</p>
+      <sub><b>React · TypeScript · Vite · Tailwind CSS</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/shashithakur-dev/portfolio">Developer Portfolio</a></h3>
+      <p>My personal portfolio repository for presenting development work, capabilities, and a direct way to connect about opportunities and projects.</p>
+      <sub><b>Portfolio · Web Development</b></sub>
     </td>
   </tr>
 </table>
 <!-- PROJECTS:END -->
 
-## 📊 GitHub Statistics
+## 📈 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shashithakur-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="Shashi's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashithakur-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shashithakur-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashithakur-dev&layout=donut&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Circular language distribution chart" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=shashithakur-dev&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shashithakur-dev&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=22D3EE&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </div>
 
-## 🤝 Let's Work Together
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=shashithakur-dev&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+</div>
 
-Have a product idea, an eCommerce store to improve, or a web development role to discuss? I'd be happy to connect.
+### 🐍 Contribution Journey
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shashithakur-dev/shashithakur-dev/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution grid snake" width="100%" />
+</div>
+
+## 🤝 Let's Build Something
+
+Have an idea, need a full-stack developer, or looking for someone to join your remote team? Let's connect.
 
 <div align="center">
   <a href="https://shashithakurdigital.com/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View portfolio" /></a>
@@ -133,5 +170,5 @@ Have a product idea, an eCommerce store to improve, or a web development role to
 
 <div align="center">
   <br/>
-  <sub>Thanks for stopping by. If you like what I build, consider following my work ⭐</sub>
+  <sub>Thanks for visiting — feel free to explore my repositories and follow my work ⭐</sub>
 </div>
